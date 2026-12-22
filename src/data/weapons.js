@@ -1,0 +1,1 @@
+SD.weapons=Object.freeze({stone:{id:'stone',label:'КАМЕНЬ',magazine:1,fireRate:1,reload:1,range:30,damage:38,projectileSpeed:390,radius:5,color:'#cec4a5',spread:0},rifle:{id:'rifle',label:'АВТОМАТ',magazine:30,fireRate:4,reload:4,range:100,damage:28,projectileSpeed:1040,radius:2.5,color:'#ffdb73',spread:0.018}});

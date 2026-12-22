@@ -1,0 +1,1 @@
+SD.CollisionSystem={segmentCircle(ax,ay,bx,by,cx,cy,r){let vx=bx-ax,vy=by-ay,d=vx*vx+vy*vy,t=d===0?0:Math.max(0,Math.min(1,((cx-ax)*vx+(cy-ay)*vy)/d));let px=ax+t*vx,py=ay+t*vy;return (px-cx)**2+(py-cy)**2<=(r*r)}};

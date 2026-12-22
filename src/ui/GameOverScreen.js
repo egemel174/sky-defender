@@ -1,0 +1,1 @@
+SD.GameOverScreen={show(kills,time){document.getElementById('finalStats').textContent='Уничтожено БПЛА: '+kills+' · Время обороны: '+Math.floor(time)+' сек.';document.getElementById('gameOver').hidden=false}};

@@ -1,0 +1,1 @@
+SD.Drone=class extends SD.Enemy{constructor(x,y,dir){super(x,y,'drone',dir)}update(dt){super.update(dt);this.x+=this.dir*this.speed*dt;this.y=this.baseY+Math.sin(this.age*1.6+this.phase)*9;if(this.x<-105||this.x>1065)this.exited=true}};

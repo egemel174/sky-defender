@@ -1,0 +1,1 @@
+SD.EventBus=class{constructor(){this.handlers=new Map()}on(key,fn){if(!this.handlers.has(key))this.handlers.set(key,[]);this.handlers.get(key).push(fn)}emit(key,payload){for(const fn of(this.handlers.get(key)||[]))fn(payload)}};
