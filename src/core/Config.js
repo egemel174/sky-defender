@@ -1,1 +1,1 @@
-window.SD=window.SD||{};SD.Config=Object.freeze({width:960,height:540,groundY:446,metersToPixels:5,baseView:75,binocularView:155,playerHP:100,spawnInterval:2.55,maxEnemies:12,colors:{skyTop:'#244e74',skyBottom:'#9bbcc5'}});
+window.SD=window.SD||{};SD.Config=Object.freeze({width:960,height:540,worldWidth:15000,worldHeight:7000,groundY:6770,metersToPixels:5,baseView:150,binocularView:500,playerHP:100,spawnInterval:9,maxEnemies:8,spawnMargin:90,colors:{skyTop:'#244e74',skyBottom:'#9bbcc5'}});
